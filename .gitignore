@@ -1,0 +1,14 @@
+node_modules/
+.netlify/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+*.zip
+*.pem
+*.key
+*.pdf
+.gugan-*-backup-*/
+Gugan_AI_*.mjs
+coverage/

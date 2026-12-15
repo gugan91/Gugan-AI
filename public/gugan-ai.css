@@ -1,0 +1,136 @@
+#ask-ai{--bg:#f1f5f9;--panel:#fff;--ink:#0f172a;--muted:#475569;--line:#cbd5e1;--accent:#1d4ed8;scroll-margin-top:90px;color:var(--ink)}.dark #ask-ai{--bg:#0f172a;--panel:#111c30;--ink:#f1f5f9;--muted:#a8b6ce;--line:#334155;--accent:#a5d8ff}#ask-ai .sectionnum,#ask-ai .mono{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--accent)}#ask-ai .sectionhead{margin:8px 0 22px}#ask-ai h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800}#ask-ai h3{font-size:1.3rem;font-weight:700}#ask-ai .muted{color:var(--muted)}#ask-ai .mode-feature{margin:16px 0}#ask-ai .mode-feature strong{font-weight:700}#ask-ai .ai-modes{display:flex;flex-wrap:wrap;gap:6px;padding:12px 15px;border-bottom:1px solid var(--line)}#ask-ai .ai-modes button{padding:7px 11px;font-size:12px;border:1px solid var(--line);border-radius:8px}#ask-ai .ai-modes button[aria-pressed=true]{background:var(--accent);color:var(--bg);font-weight:700}#ask-ai .ai-jd{padding:12px 15px;border-bottom:1px solid var(--line)}#ask-ai .ai-jd label{font-size:13px;font-weight:700}#ask-ai .ai-jd textarea{display:block;width:100%;height:125px;resize:vertical;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:10px;font-size:13px;margin:7px 0}#ask-ai .ai-jd small,#ask-ai .ai-stamp{font-size:11px;color:var(--muted)}#ask-ai [hidden]{display:none!important}#ask-ai .ai-msg{line-height:1.5}#ask-ai .ai-log{min-width:0}#ask-ai .ai-chat{min-width:0}#ai-float{--accent:#2563eb;--bg:#fff;--line:#93c5fd;--shadow:0 8px 25px #0f172a44;z-index:45}#ask-ai button:focus-visible,#ai-float:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.ai-layout{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.5fr);gap:22px}.ai-info,.ai-chat{border:1px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden}.ai-info{padding:24px}.ai-info h3{margin:12px 0}.ai-info p,.ai-info small{color:var(--muted);font-size:13px}.ai-pipeline{display:grid;margin:22px 0}.ai-pipeline span{border:1px solid var(--line);border-radius:9px;padding:8px 12px;font-size:13px;background:var(--bg)}.ai-pipeline i{text-align:center;color:var(--accent);font-style:normal}.ai-head{display:flex;align-items:center;gap:11px;padding:15px;border-bottom:1px solid var(--line)}.ai-avatar{border-radius:11px;background:var(--accent);color:var(--bg);width:38px;height:38px;display:grid;place-items:center;font-size:24px}.ai-status{font-size:11px;color:var(--muted)}.ai-plain{margin-left:auto;background:none;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12px}.ai-log{min-height:280px;height:345px;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:12px;overscroll-behavior:contain}.ai-msg{max-width:92%;border-radius:12px;padding:11px 14px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.ai-msg.bot{align-self:flex-start;background:var(--bg);border:1px solid var(--line)}.ai-msg.user{align-self:flex-end;background:var(--accent);color:var(--bg)}.ai-sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;white-space:normal}.ai-sources a{border:1px solid var(--line);border-radius:6px;color:var(--accent);font-size:11px;padding:3px 7px}.ai-prompts{display:flex;flex-wrap:wrap;gap:7px;padding:10px 15px}.ai-prompts button{font-size:11px;background:none;border:1px solid var(--line);border-radius:20px;padding:6px 10px}.ai-prompts button:hover,.ai-plain:hover{border-color:var(--accent)}.ai-form{display:flex;gap:8px;padding:13px 15px;border-top:1px solid var(--line)}.ai-form input{font:inherit;min-width:0;flex:1;background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:10px 12px;font-size:14px}.ai-form button{background:var(--accent);color:var(--bg);border:0;border-radius:9px;padding:8px 14px;font-weight:700;font-size:13px}.ai-form button:disabled{opacity:.5;cursor:wait}.ai-note{color:var(--muted);font-size:10px;padding:0 15px 12px}.ai-float{position:fixed;right:20px;bottom:20px;background:var(--accent);color:var(--bg);border:1px solid var(--line);border-radius:24px;padding:11px 17px;font-weight:700;font-size:13px;z-index:8;box-shadow:var(--shadow)}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:740px){.ai-layout{grid-template-columns:1fr}.ai-log{height:320px}.ai-float{right:12px;bottom:12px}.ai-info{padding:18px}}
+
+/* Gugan AI refinement v3 */
+#ask-ai{max-width:1320px;margin-inline:auto;--user-ink:#fff;--user-bg:#1d4ed8;--scroll:#64748b;font-size:16px;scroll-margin-top:76px}
+.dark #ask-ai{--user-ink:#102039;--user-bg:#a5d8ff;--scroll:#526783}
+#ask-ai .sectionhead p{max-width:82ch;font-size:17px;line-height:1.65}
+#ask-ai .ai-layout{grid-template-columns:minmax(230px,.66fr) minmax(0,1.8fr);gap:24px;align-items:start}
+#ask-ai .ai-info{padding:26px;border-radius:20px}
+#ask-ai .ai-info h3{font-size:23px;line-height:1.25;margin-bottom:22px}
+#ask-ai .mode-feature strong{font-size:16px;display:block;margin-bottom:5px}
+#ask-ai .ai-info p{font-size:15px;line-height:1.6}
+#ask-ai .ai-info small{display:block;font-size:13px;line-height:1.65}
+#ask-ai .ai-pipeline span{font-size:14px;padding:11px 13px}
+#ask-ai .ai-chat{border-radius:20px;box-shadow:0 14px 42px #02061716;display:flex;flex-direction:column;min-width:0}
+#ask-ai .ai-head{padding:18px 20px;gap:13px}
+#ask-ai .ai-head strong{font-size:20px;letter-spacing:-.025em}
+#ask-ai .ai-avatar{width:44px;height:44px;color:var(--user-ink);background:var(--user-bg);flex:none}
+#ask-ai .ai-status{font-size:13px;line-height:1.4}
+#ask-ai .ai-plain{font-size:14px;padding:9px 13px;min-height:40px}
+#ask-ai .ai-modes{gap:8px;padding:14px 20px}
+#ask-ai .ai-modes button{font-size:14px;min-height:42px;padding:9px 15px;color:var(--ink)}
+#ask-ai .ai-modes button[aria-pressed=true],#ask-ai .ai-form button{background:var(--user-bg);color:var(--user-ink)!important}
+#ask-ai .ai-log{height:clamp(440px,58vh,650px);min-height:440px;padding:20px;gap:16px;scrollbar-width:thin;scrollbar-color:var(--scroll) transparent}
+#ask-ai .ai-log::-webkit-scrollbar{width:6px}#ask-ai .ai-log::-webkit-scrollbar-thumb{background:var(--scroll);border-radius:10px}#ask-ai .ai-log::-webkit-scrollbar-track{background:transparent}
+#ask-ai .ai-msg{flex-shrink:0;font-size:16px;line-height:1.72;padding:15px 17px;max-width:96%;border-radius:15px;letter-spacing:0}
+#ask-ai .ai-msg.user{max-width:86%;background:var(--user-bg);color:var(--user-ink)!important;line-height:1.55}
+#ask-ai .ai-msg.bot{width:fit-content;min-width:0;white-space:normal}
+#ask-ai .ai-answer{white-space:normal;overflow-wrap:anywhere}
+#ask-ai .ai-answer p{margin:0 0 12px;white-space:pre-wrap}
+#ask-ai .ai-answer h4{font-size:17px;line-height:1.4;font-weight:750;margin:15px 0 7px;color:var(--ink)}
+#ask-ai .ai-answer h4:first-child{margin-top:0}
+#ask-ai .ai-answer ul,#ask-ai .ai-answer ol{padding-left:23px;margin:6px 0 14px;list-style-position:outside}
+#ask-ai .ai-answer ul{list-style-type:disc}#ask-ai .ai-answer ol{list-style-type:decimal}
+#ask-ai .ai-answer li{padding-left:3px;margin:5px 0;white-space:pre-wrap}
+#ask-ai .ai-answer strong{font-weight:700;color:inherit}
+#ask-ai .ai-answer > :last-child{margin-bottom:0}
+#ask-ai .ai-cite{font-size:12px;color:var(--accent);font-weight:650;white-space:nowrap;text-decoration:underline;text-underline-offset:2px}
+#ask-ai .ai-sources{gap:8px;border-top:1px solid var(--line);padding-top:12px;margin-top:15px}
+#ask-ai .ai-sources-label{width:100%;font-size:12px;font-weight:700;color:var(--muted)}
+#ask-ai .ai-sources a{font-size:13px;padding:6px 9px;line-height:1.4;overflow-wrap:anywhere}
+#ask-ai .ai-prompts{padding:12px 20px;gap:8px}
+#ask-ai .ai-prompts button{font-size:13px;min-height:38px;padding:8px 13px;color:var(--ink)}
+#ask-ai .ai-form{padding:16px 20px;gap:10px}
+#ask-ai .ai-form input,#ask-ai .ai-form button{font-size:16px;min-height:48px}
+#ask-ai .ai-form button{padding:10px 17px;white-space:normal}
+#ask-ai .ai-jd{padding:15px 20px}#ask-ai .ai-jd label{font-size:15px}#ask-ai .ai-jd textarea{font-size:16px;line-height:1.6;height:145px;padding:12px}
+#ask-ai .ai-jd small,#ask-ai .ai-stamp,#ask-ai .ai-note{font-size:12px;line-height:1.5}
+#ask-ai .ai-note{padding:0 20px 15px}
+#ai-float{font-size:15px;min-height:46px;color:#fff;background:#1d4ed8}
+@media(max-width:900px){#ask-ai .ai-layout{grid-template-columns:1fr}#ask-ai .ai-info{order:2}#ask-ai .ai-chat{order:1}#ask-ai .ai-log{height:clamp(360px,55vh,530px);min-height:360px}}
+@media(max-width:480px){#ask-ai .ai-head,#ask-ai .ai-modes,#ask-ai .ai-form,#ask-ai .ai-prompts,#ask-ai .ai-jd{padding-inline:12px}#ask-ai .ai-log{padding:12px}#ask-ai .ai-msg{padding:12px;max-width:100%;font-size:16px}#ask-ai .ai-msg.user{max-width:93%}#ask-ai .ai-modes button{font-size:13px;padding:8px 10px}#ask-ai .ai-form button{font-size:14px;padding:8px 12px}#ask-ai .ai-info{padding:18px}}
+
+/* Gugan conversational workspace v4 */
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;letter-spacing:-.012em}body .mesh-bg{animation:none;opacity:.20}body header{backdrop-filter:saturate(150%) blur(22px);-webkit-backdrop-filter:saturate(150%) blur(22px)}
+#ask-ai{--bg:#f5f5f7;--panel:#fff;--ink:#1d1d1f;--muted:#62626a;--line:#d9d9df;--accent:#0066cc;--user-bg:#0066cc;--user-ink:white;--scroll:#b7b7bf;max-width:1320px;font-family:inherit;padding-block:64px}
+.dark #ask-ai{--bg:#1c1c1e;--panel:#161618;--ink:#f5f5f7;--muted:#b5b5bd;--line:#3a3a3e;--accent:#80baff;--user-bg:#0875e1;--user-ink:#fff;--scroll:#62626b}
+#ask-ai h2{font-size:clamp(40px,5vw,64px);letter-spacing:-.055em;line-height:1.08;font-weight:750}#ask-ai .sectionnum{font-size:12px;letter-spacing:.12em}#ask-ai .sectionhead{margin-bottom:34px}#ask-ai .sectionhead p{font-size:18px;line-height:1.55;max-width:70ch;margin-top:14px}
+#ask-ai .ai-layout{grid-template-columns:minmax(225px,.53fr) minmax(0,1.8fr);gap:22px}#ask-ai .ai-chat,#ask-ai .ai-info{border-radius:26px;box-shadow:0 12px 44px #0000000c;border:1px solid var(--line)}#ask-ai .ai-info{background:var(--bg);padding:24px}#ask-ai .ai-info h3{font-size:25px;letter-spacing:-.04em}#ask-ai .ai-info .ai-pipeline{display:none}#ask-ai .ai-info small{border-top:1px solid var(--line);padding-top:15px;margin-top:20px;font-size:12px}#ask-ai .mode-feature{margin:20px 0}#ask-ai .mode-feature p{font-size:14px;line-height:1.55}
+#ask-ai .ai-head{padding:20px 24px}#ask-ai .ai-avatar{border-radius:15px;background:linear-gradient(145deg,#0875e1,#7647df);color:white;box-shadow:0 4px 14px #0066cc30}#ask-ai .ai-head strong{font-size:21px;letter-spacing:-.035em}#ask-ai .ai-status{font-size:13px}#ask-ai .ai-plain{border-radius:99px;font-size:13px;color:var(--ink)}
+#ask-ai .ai-modes{background:var(--bg);margin:12px 20px 5px;border-radius:13px;padding:4px;gap:4px;border:0}#ask-ai .ai-modes button{flex:1;border:0;border-radius:10px;font-weight:550;font-size:14px;min-height:40px}#ask-ai .ai-modes button[aria-pressed=true]{background:var(--panel);color:var(--ink)!important;box-shadow:0 1px 5px #00000018;font-weight:650}
+#ask-ai .ai-log{height:clamp(450px,60vh,690px);min-height:450px;padding:24px;gap:20px}#ask-ai .ai-msg{font-size:16px;line-height:1.72;letter-spacing:-.008em}#ask-ai .ai-msg.bot{background:none;border:none;padding:5px 2px;max-width:100%;width:100%}#ask-ai .ai-msg.user{border-radius:20px 20px 5px 20px;padding:12px 16px;max-width:84%;font-size:16px}#ask-ai .ai-answer h4{font-size:19px;letter-spacing:-.025em;margin-top:20px}#ask-ai .ai-answer p{margin-bottom:14px}#ask-ai .ai-sources{border-top:1px solid var(--line);gap:6px}#ask-ai .ai-sources a{border-radius:9px;background:var(--bg);font-size:12px}#ask-ai .ai-copy{display:block;color:var(--muted);font-size:12px;padding:6px 0;margin-top:10px;text-decoration:underline;text-underline-offset:3px}
+#ask-ai .ai-prompts{padding:10px 24px;gap:8px}#ask-ai .ai-prompts button{border-radius:99px;background:var(--bg);font-size:13px;line-height:1.35;padding:8px 13px;min-height:36px}#ask-ai .ai-form{margin:8px 20px 12px;border:1px solid var(--line);border-radius:24px;padding:7px;background:var(--bg);align-items:center;gap:5px}#ask-ai .ai-form input{border:0;background:transparent;border-radius:20px;padding:12px;min-height:46px;font-size:16px}#ask-ai .ai-form button{border-radius:18px;background:var(--user-bg);color:var(--user-ink)!important;font-size:14px;min-height:46px;padding:10px 16px}#ask-ai .ai-note{padding:0 25px 18px}#ask-ai .ai-jd{margin:10px 20px;padding:10px 0}#ask-ai .ai-jd textarea{border-radius:15px;background:var(--bg)}
+#ask-ai .ai-pending{color:var(--muted);font-size:14px;display:flex;align-items:center;gap:10px}#ask-ai .ai-pending::before{content:'';width:15px;height:15px;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:ai-spin .85s linear infinite;flex:none}@keyframes ai-spin{to{transform:rotate(360deg)}}#ai-float{background:#0066cc;color:#fff;border:0;border-radius:100px;box-shadow:0 8px 24px #0066cc40;padding:13px 20px}
+@media(max-width:900px){#ask-ai{padding-block:36px}#ask-ai .ai-layout{grid-template-columns:1fr}#ask-ai .ai-chat{order:1}#ask-ai .ai-info{order:2}#ask-ai .ai-log{height:clamp(360px,55vh,530px);min-height:360px}}
+@media(max-width:480px){#ask-ai .ai-head,#ask-ai .ai-log,#ask-ai .ai-prompts{padding-inline:14px}#ask-ai .ai-modes,#ask-ai .ai-form,#ask-ai .ai-jd{margin-inline:10px}#ask-ai .ai-modes button{font-size:12px;padding:8px 5px}#ask-ai .ai-msg.user{max-width:94%}#ask-ai .ai-form input{padding-inline:9px}#ask-ai .ai-form button{font-size:13px;padding-inline:11px}#ask-ai .ai-note{padding-inline:14px}}
+@media(prefers-reduced-motion:reduce){#ask-ai *,body .mesh-bg{animation:none!important;scroll-behavior:auto!important}}
+
+/* Gugan final polish v5 */
+#ask-ai{box-sizing:border-box;width:min(100%,1320px);max-width:1320px;margin-left:auto!important;margin-right:auto!important;padding-inline:clamp(16px,3vw,36px);scroll-margin-top:88px}
+#ask-ai .ai-layout{grid-template-columns:minmax(210px,265px) minmax(0,1fr);align-items:start;gap:24px;width:100%;min-width:0}
+#ask-ai .ai-chat{display:flex;flex-direction:column;min-width:0;max-width:100%;overflow:hidden}
+#ask-ai .ai-head,#ask-ai .ai-modes,#ask-ai .ai-jd,#ask-ai .ai-prompts,#ask-ai .ai-form,#ask-ai .ai-note{flex-shrink:0}
+#ask-ai .ai-log{display:flex;flex-direction:column;flex:0 0 auto;height:clamp(350px,53dvh,620px);min-height:0;overflow-y:auto;overscroll-behavior-y:contain;scroll-padding:18px;padding:20px 26px;gap:18px}
+#ask-ai .ai-msg{flex-shrink:0;min-width:0;line-height:1.65;font-size:16px;overflow-wrap:anywhere}
+#ask-ai .ai-msg.bot{max-width:78ch;width:100%}#ask-ai .ai-msg.user{max-width:85%;white-space:pre-wrap}
+#ask-ai .ai-answer h4{font-size:18px;line-height:1.35;margin:14px 0 8px}#ask-ai .ai-answer p{margin:0 0 10px}#ask-ai .ai-answer p:last-child{margin-bottom:0}
+#ask-ai .ai-sources{padding-top:10px;margin-top:14px}#ask-ai .ai-sources a{font-size:12px}#ask-ai .ai-copy{margin-top:4px}
+#ask-ai .ai-info h3{font-size:23px;line-height:1.25}#ask-ai .ai-info small{line-height:1.55}#ask-ai .ai-modes button[aria-pressed=true]{outline:1px solid var(--line);color:var(--accent)!important}
+#ask-ai .ai-jd textarea{height:104px;min-height:72px;max-height:240px}#ask-ai .ai-jd-preview{margin-top:8px;border-top:1px solid #ffffff55;padding-top:8px;font-size:13px}#ask-ai .ai-jd-preview summary{cursor:pointer}#ask-ai .ai-jd-preview div{white-space:pre-wrap;max-height:180px;overflow:auto;margin-top:8px}
+#ask-ai .ai-form input:focus{outline:2px solid var(--accent);outline-offset:-2px}#ask-ai .ai-form{margin-top:4px}#ask-ai .ai-prompts{padding-block:8px}
+@media(max-width:900px){#ask-ai .ai-layout{grid-template-columns:minmax(0,1fr)}#ask-ai .ai-info{order:2}#ask-ai .ai-chat{order:1}#ask-ai .ai-log{height:clamp(300px,52dvh,560px)}}
+@media(max-width:480px){#ask-ai{padding-inline:12px}#ask-ai .ai-log{padding:14px;gap:14px}#ask-ai .ai-msg.user{max-width:94%}#ask-ai .ai-prompts{max-height:94px;overflow-y:auto}}
+
+/* Gugan final vision v6 */
+#ask-ai{display:block!important;width:min(100%,1180px);max-width:1180px;margin-inline:auto!important;padding:clamp(32px,5vw,76px) clamp(14px,4vw,42px);color:var(--ink);scroll-margin-top:80px}
+#ask-ai .sectionnum{text-align:center;letter-spacing:.12em;font-size:12px}
+#ask-ai .sectionhead{text-align:center;margin:12px auto 32px;max-width:900px}
+#ask-ai .sectionhead h2{font-size:clamp(36px,5.2vw,64px);line-height:1.08;letter-spacing:-.045em;font-weight:750;margin:0}
+#ask-ai .sectionhead .ai-tagline{font-size:clamp(23px,3.2vw,38px);font-weight:650;letter-spacing:-.035em;line-height:1.2;color:var(--muted);margin:6px auto 0}
+#ask-ai .sectionhead p.muted{font-size:16px;line-height:1.6;margin:16px auto 0;max-width:60ch}
+#ask-ai .ai-layout{display:block;width:100%;max-width:1000px;margin-inline:auto}
+#ask-ai .ai-chat{width:100%;max-width:100%;margin-inline:auto;border-radius:26px;box-shadow:0 16px 48px #00000010}
+#ask-ai .ai-head{padding:19px 24px;gap:12px}
+#ask-ai .ai-avatar{width:42px;height:42px;background:#0071e3;box-shadow:none;border-radius:13px;flex:none}
+#ask-ai .ai-head>div:nth-child(2){flex:1;min-width:0}
+#ask-ai .ai-head-actions{display:flex;gap:7px;align-items:center;flex:none}
+#ask-ai .ai-head-actions .ai-plain{margin:0;white-space:nowrap;min-height:36px;padding:8px 12px}
+#ask-ai .ai-head-actions .ai-icon-button{min-width:38px;font-size:18px;padding:5px 8px;line-height:1}
+#ask-ai .ai-modes{margin:12px 24px 0;min-height:46px}
+#ask-ai .ai-modes button{background:transparent;color:var(--ink)}
+#ask-ai .ai-modes button[aria-pressed=true]{background:var(--panel);outline:1px solid var(--line);color:var(--accent)!important}
+#ask-ai .ai-log{height:clamp(330px,49dvh,550px);padding:24px clamp(18px,4vw,44px);gap:22px;scrollbar-width:thin;scrollbar-color:var(--scroll) transparent}
+#ask-ai .ai-log.ai-welcome{height:auto;min-height:105px;max-height:200px;justify-content:flex-start;padding-block:28px 12px}
+#ask-ai .ai-msg.bot{max-width:76ch;width:100%;padding:0;align-self:flex-start}
+#ask-ai .ai-msg.user{background:var(--user-bg);color:var(--user-ink);max-width:min(83%,72ch);padding:11px 16px;line-height:1.5;border-radius:20px 20px 5px 20px;align-self:flex-end}
+#ask-ai .ai-answer h4{font-size:18px;line-height:1.35;margin:18px 0 8px}
+#ask-ai .ai-answer p,#ask-ai .ai-answer li{line-height:1.65}
+#ask-ai .ai-answer ul,#ask-ai .ai-answer ol{margin:8px 0 14px;padding-inline-start:24px}
+#ask-ai .ai-prompts{padding:8px clamp(18px,4vw,44px);max-height:110px;overflow-y:auto}
+#ask-ai .ai-prompts.ai-starters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-height:none;padding-block:10px 18px}
+#ask-ai .ai-prompts.ai-starters button{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;min-height:74px;border-radius:15px;text-align:left;padding:14px 16px;white-space:normal;color:var(--ink);background:var(--bg)}
+#ask-ai .ai-prompts.ai-starters strong{font-size:14px;font-weight:650;color:var(--accent)}
+#ask-ai .ai-prompts.ai-starters span{font-size:13px;line-height:1.4;color:var(--muted)}
+#ask-ai .ai-prompts button:hover{border-color:var(--accent)}
+#ask-ai .ai-form{margin:10px 24px 9px;padding:6px;gap:8px;border-radius:26px;box-shadow:none}
+#ask-ai .ai-form input{min-width:0;box-shadow:none}
+#ask-ai .ai-form input:focus{outline:0}#ask-ai .ai-form:focus-within{border-color:var(--accent)}
+#ask-ai .ai-form button{min-width:68px;border-radius:21px}
+#ask-ai .ai-note{text-align:center;padding:0 24px 16px;font-size:12px;line-height:1.5}
+#ask-ai .ai-disclosure{max-width:1000px;margin:16px auto 0;text-align:center;font-size:12px;line-height:1.55;color:var(--muted)}
+#ask-ai .ai-disclosure summary{cursor:pointer;margin-top:6px;text-decoration:underline;text-underline-offset:3px}
+#ask-ai .ai-disclosure details p{max-width:80ch;margin:10px auto}
+#ask-ai .ai-chat:fullscreen{box-sizing:border-box;border:0;border-radius:0;width:100%;height:100%;max-width:none;margin:0;background:var(--panel);color:var(--ink);padding:0 max(0px,calc((100vw - 1020px)/2))}
+#ask-ai .ai-chat:fullscreen .ai-log{flex:1 1 0;height:auto;max-height:none;min-height:0}
+#ask-ai .ai-chat:fullscreen .ai-log.ai-welcome{justify-content:center}
+@media(max-width:600px){#ask-ai{padding-inline:12px}#ask-ai .sectionhead{margin-bottom:22px}#ask-ai .ai-chat{border-radius:20px}#ask-ai .ai-head{padding:14px 12px;gap:8px}#ask-ai .ai-head strong{font-size:19px}#ask-ai .ai-avatar{width:35px;height:35px}#ask-ai .ai-status{font-size:11px}#ask-ai .ai-head-actions{gap:3px}#ask-ai .ai-head-actions .ai-plain{font-size:12px;min-height:34px;padding:6px 8px}#ask-ai .ai-head-actions .ai-icon-button{min-width:30px;font-size:16px;padding:4px}#ask-ai .ai-modes{margin-inline:10px}#ask-ai .ai-log{height:clamp(290px,46dvh,500px);padding:16px;gap:18px}#ask-ai .ai-log.ai-welcome{height:auto;min-height:95px}#ask-ai .ai-msg.user{max-width:92%}#ask-ai .ai-prompts{padding-inline:12px}#ask-ai .ai-prompts.ai-starters{gap:7px}#ask-ai .ai-prompts.ai-starters button{padding:11px;min-height:88px}#ask-ai .ai-prompts.ai-starters strong{font-size:13px}#ask-ai .ai-prompts.ai-starters span{font-size:12px}#ask-ai .ai-form{margin-inline:10px}#ask-ai .ai-note{padding-inline:12px}}
+@media(max-width:360px){#ask-ai .ai-head-actions #ai-clear{font-size:11px}#ask-ai .ai-head-actions .ai-icon-button{min-width:26px}#ask-ai .ai-prompts.ai-starters{grid-template-columns:1fr}}
+
+/* Gugan final branding v6.1 */
+#ask-ai .ai-disclosure .ai-credit{font-weight:600;font-size:13px;color:var(--ink);margin:0 0 7px}
+#ask-ai .ai-disclosure details{max-width:80ch;margin-inline:auto}
+#ask-ai .ai-disclosure details p{text-align:left;line-height:1.65}
+.gugan-footer-credit{display:flex;flex-direction:column;gap:6px;line-height:1.55}
+.gugan-footer-credit .gugan-footer-purpose{font-size:clamp(20px,2.5vw,28px);font-weight:700;line-height:1.18;letter-spacing:-.035em;color:inherit;margin:0 0 8px}
+.gugan-footer-credit .gugan-footer-author{font-weight:600}
+@media(max-width:600px){#ask-ai .ai-disclosure details p{padding-inline:10px}.gugan-footer-credit{margin-bottom:14px}}
